@@ -1,0 +1,27 @@
+# --- Core API ---
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+requests>=2.31.0
+passlib 
+bcrypt
+
+# --- Database ---
+sqlalchemy>=2.0.25
+psycopg2-binary>=2.9.9
+alembic>=1.13.1
+
+# --- Environment ---
+pydantic-settings>=2.1.0
+python-dotenv>=1.0.0
+
+# --- AI & OCR (The Critical Part) ---
+paddlepaddle
+paddleocr>=2.7.0
+# Numpy wajib di bawah 2.0.0 agar Paddle tidak crash
+numpy<2.0.0
+# OpenCV versi headless (tanpa GUI) agar ringan di server
+opencv-python-headless>=4.9.0
+
+# --- Telegram ---
+python-telegram-bot>=20.7
